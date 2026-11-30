@@ -1,0 +1,91 @@
+[
+ {
+  "id": "naturalearth",
+  "nome": "Natural Earth 5.1.1 (admin-0, admin-1 estados/províncias, populated places) 1:10m",
+  "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "licenca": "Domínio público",
+  "atribuicao": "Made with Natural Earth.",
+  "consultado_em": "2026-11-29",
+  "arquivos_embarcados": [
+   "geo.topo.json",
+   "vizinhos.json",
+   "cenarios/*.json (cidades, áreas)"
+  ]
+ },
+ {
+  "id": "geonames",
+  "nome": "GeoNames cities5000 e admin1CodesASCII",
+  "url": "https://www.geonames.org/export/",
+  "licenca": "CC BY 4.0",
+  "atribuicao": "Cidades: GeoNames (https://www.geonames.org), CC BY 4.0.",
+  "consultado_em": "2026-11-29",
+  "arquivos_embarcados": [
+   "cenarios/*.json (cidades e peso urbano regional)"
+  ]
+ },
+ {
+  "id": "wdi",
+  "nome": "World Bank World Development Indicators (25 indicadores, 1985–2025)",
+  "url": "https://data.worldbank.org/",
+  "licenca": "CC BY 4.0 (sem uso de logotipo/endosso do Banco Mundial)",
+  "atribuicao": "The World Bank: World Development Indicators (CC BY 4.0).",
+  "consultado_em": "2026-11-29",
+  "arquivos_embarcados": [
+   "cenarios/*.json (indicadores e população regional)"
+  ]
+ },
+ {
+  "id": "wikidata",
+  "nome": "Wikidata P1082 (população RFA Q713750 e RDA Q16957, 1990)",
+  "url": "https://www.wikidata.org/wiki/Q16957",
+  "licenca": "CC0",
+  "atribuicao": "Wikidata (CC0).",
+  "consultado_em": "2026-11-29",
+  "arquivos_embarcados": [
+   "cenarios/1990-01.json (população RFA/RDA)"
+  ]
+ },
+ {
+  "id": "pesquisa-historica",
+  "nome": "Pesquisa histórica própria (organizações, Iêmen, eventos) com referências na Wikipédia, Statoids e páginas oficiais",
+  "url": "https://en.wikipedia.org/",
+  "licenca": "Fatos reescritos; nenhum texto copiado (Wikipédia: CC BY-SA 4.0 apenas como referência)",
+  "atribuicao": "Referências citadas campo a campo nos cenários.",
+  "consultado_em": "2026-11-29",
+  "arquivos_embarcados": [
+   "cenarios/*.json (organizacoes, tratados, conflitos, eventos_historicos)"
+  ]
+ },
+ {
+  "id": "mapeamento-autoral",
+  "nome": "Tabelas autorais célula moderna -> entidade política em 1990/2026 e recorte estimado de Berlim",
+  "url": "dados/regras.py",
+  "licenca": "Obra da equipe SETED",
+  "atribuicao": "—",
+  "consultado_em": "2026-11-29",
+  "arquivos_embarcados": [
+   "cenarios/*.json (regioes)",
+   "geo.topo.json (c:DEU-BEW, c:DEU-BEO)"
+  ]
+ },
+ {
+  "id": "politica-curada",
+  "nome": "Política curada (frente A2): regime, governo, partidos por país simulado",
+  "url": "dados/curado/politica/",
+  "licenca": "Obra da equipe; fontes por país em fontes_politicas",
+  "atribuicao": "—",
+  "consultado_em": "2026-11-29",
+  "arquivos_embarcados": [
+   "cenarios/*.json (paises[].regime/governo/partidos)"
+  ]
+ },
+ {
+  "id": "metodo-populacao-regional",
+  "nome": "Método: população regional = população nacional WDI distribuída por cidades GeoNames (parcela urbana, limitada à soma das cidades escaladas ao ano) + área (restante); cidades 1990 = população atual × razão nacional 1990/atual",
+  "url": "dados/populacao.py",
+  "licenca": "Obra da equipe",
+  "atribuicao": "—",
+  "consultado_em": "2026-11-29",
+  "arquivos_embarcados": []
+ }
+]
